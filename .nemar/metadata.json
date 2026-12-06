@@ -1,11 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG Anesthesia Dataset (Yousefi et al., 2025)",
+  "description": "A BIDS derivative conversion of a single-subject 64-channel EEG recording acquired during propofol anesthesia induction and emergence, originally deposited on DANDI as dandiset 001285. The recording is an example session from the ten-volunteer study of Purdon et al. (2013) on EEG signatures of loss and recovery of consciousness. Data were converted from NWB to BrainVision format with MNE-BIDS at 250 Hz.",
+  "methods_description": "EEG was originally acquired at 5,000 Hz (0.016-1000 Hz bandwidth) with a 64-channel BrainVision MRI Plus system, then anti-alias filtered and downsampled to 250 Hz before deposition. The protocol included a 20-minute baseline, stepwise increasing and decreasing propofol effect-site concentrations (14 minutes each) with a yes-no behavioral task every 4 seconds, and a post-infusion baseline. The NWB time series was converted to BIDS BrainVision using mne-bids 0.20.0.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Ali Yousefi": {
       "orcid": "0009-0006-8777-8262"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Propofol",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015742"
+    },
+    {
+      "term": "Anesthesia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000758"
+    },
+    {
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+    },
+    {
+      "term": "loss and recovery of consciousness"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.48324/dandi.001285/0.250110.2125",
@@ -28,14 +56,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG Anesthesia Dataset (Yousefi et al., 2025)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "566 MB (4 files)"
   ],
@@ -48,30 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A BIDS-formatted conversion of a single-subject EEG recording acquired during propofol anesthesia, taken from DANDI:001285. The recording has 64 channels sampled at 250 Hz and lasts about 2.6 hours. It is an example session from a study of ten healthy volunteers examining EEG signatures of loss and recovery of consciousness under propofol.",
-  "methods_description": "The source NWB TimeSeries (64 channels, 250 Hz, microvolts) was converted to BrainVision format in BIDS using mne-bids 0.20.0. Channel names EEG001-EEG064 reflect the unlabeled channel matrix in the source file. No event markers are present. The original study was approved by the MGH Human Research Committee and enrolled healthy volunteers aged 18-36 years.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Anesthesia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000758"
-    },
-    {
-      "term": "Propofol",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015742"
-    },
-    {
-      "term": "Consciousness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
-    },
-    {
-      "term": "loss of consciousness"
-    }
-  ],
-  "source_hash": "863aaf70736ec171069ae8ec6bda4163ea570145bd5c0ee29cb655808bb3fcb4"
+  "source_hash": "ea5b18ccfa03a466457f535743f5146d7d6cc0af7da47c9d3d6a22f2e1b05b4b"
 }
