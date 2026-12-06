@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001260-blue)](https://doi.org/10.82901/nemar.nm001260)
+
 # EEG Anesthesia Dataset (Yousefi et al., 2025)
 
 BIDS derivative EEG conversion of DANDI:001285 (version `0.250110.2125`, `doi:10.48324/dandi.001285/0.250110.2125`, `CC-BY-4.0`).
