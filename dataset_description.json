@@ -1,0 +1,31 @@
+{
+  "Name": "EEG Anesthesia Dataset (Yousefi et al., 2025)",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Ali Yousefi"
+  ],
+  "HowToAcknowledge": "Please cite DANDI:001285 (doi:10.48324/dandi.001285/0.250110.2125) and Purdon et al. (2013) PNAS 110(12):E1142-E1151 (doi:10.1073/pnas.1221180110).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1073/pnas.1221180110"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://dandiarchive.org/dandiset/001285/0.250110.2125",
+      "DOI": "10.48324/dandi.001285/0.250110.2125",
+      "Version": "0.250110.2125"
+    }
+  ],
+  "EthicsApprovals": [
+    "ten healthy, consenting volunteers aged 18–36 years participated in a study approved by the MGH Human Research Committee."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "mne_bids",
+      "Version": "0.20.0",
+      "Description": "Converted NWB TimeSeries (example_timeseries, 64 channels at 250 Hz in microvolts) from DANDI:001285 v0.250110.2125 to BIDS BrainVision."
+    }
+  ]
+}
