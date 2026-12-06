@@ -31,5 +31,6 @@
       "Version": "0.20.0",
       "Description": "Converted NWB TimeSeries (example_timeseries, 64 channels at 250 Hz in microvolts) from DANDI:001285 v0.250110.2125 to BIDS BrainVision."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001260"
 }
