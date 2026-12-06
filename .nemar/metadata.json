@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Ali Yousefi": {
+      "orcid": "0009-0006-8777-8262"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.48324/dandi.001285/0.250110.2125",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1073/pnas.1221180110",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001260",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001260",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG Anesthesia Dataset (Yousefi et al., 2025)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "566 MB (4 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS-formatted conversion of a single-subject EEG recording acquired during propofol anesthesia, taken from DANDI:001285. The recording has 64 channels sampled at 250 Hz and lasts about 2.6 hours. It is an example session from a study of ten healthy volunteers examining EEG signatures of loss and recovery of consciousness under propofol.",
+  "methods_description": "The source NWB TimeSeries (64 channels, 250 Hz, microvolts) was converted to BrainVision format in BIDS using mne-bids 0.20.0. Channel names EEG001-EEG064 reflect the unlabeled channel matrix in the source file. No event markers are present. The original study was approved by the MGH Human Research Committee and enrolled healthy volunteers aged 18-36 years.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Anesthesia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000758"
+    },
+    {
+      "term": "Propofol",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015742"
+    },
+    {
+      "term": "Consciousness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
+    },
+    {
+      "term": "loss of consciousness"
+    }
+  ],
+  "source_hash": "863aaf70736ec171069ae8ec6bda4163ea570145bd5c0ee29cb655808bb3fcb4"
+}
