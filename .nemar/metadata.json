@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Anesthesia Dataset (Yousefi et al., 2025)",
-  "description": "A BIDS derivative conversion of a single-subject 64-channel EEG recording acquired during propofol anesthesia induction and emergence, originally deposited on DANDI as dandiset 001285. The recording is an example session from the ten-volunteer study of Purdon et al. (2013) on EEG signatures of loss and recovery of consciousness. Data were converted from NWB to BrainVision format with MNE-BIDS at 250 Hz.",
-  "methods_description": "EEG was originally acquired at 5,000 Hz (0.016-1000 Hz bandwidth) with a 64-channel BrainVision MRI Plus system, then anti-alias filtered and downsampled to 250 Hz before deposition. The protocol included a 20-minute baseline, stepwise increasing and decreasing propofol effect-site concentrations (14 minutes each) with a yes-no behavioral task every 4 seconds, and a post-infusion baseline. The NWB time series was converted to BIDS BrainVision using mne-bids 0.20.0.",
+  "description": "A BIDS derivative conversion of the DANDI:001285 EEG Anesthesia Dataset, containing one 64-channel BrainVision EEG recording at 250 Hz from a single subject. The recording is an example session from a propofol-induced loss and recovery of consciousness study in healthy volunteers. The data were converted from NWB to BIDS with mne-bids.",
+  "methods_description": "The original EEG was acquired at 5,000 Hz (0.016-1000 Hz bandwidth) on a 64-channel BrainVision MRI Plus system, then anti-alias filtered and downsampled to 250 Hz before deposition on DANDI. The protocol included baseline EEG, stepwise increasing and decreasing propofol effect-site concentrations with a behavioral task, and a post-infusion baseline. The NWB TimeSeries was converted to BIDS BrainVision format using mne-bids 0.20.0.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,7 +31,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D003243"
     },
     {
-      "term": "loss and recovery of consciousness"
+      "term": "loss of consciousness"
+    },
+    {
+      "term": "BIDS derivative"
     }
   ],
   "related_identifiers": [
@@ -71,7 +74,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "ea5b18ccfa03a466457f535743f5146d7d6cc0af7da47c9d3d6a22f2e1b05b4b"
+  "source_hash": "aff2d563f2f358c4b1fdfd7fdbff7abddccb862333302107a385ac7d7b578653"
 }
