@@ -1,8 +1,8 @@
 {
   "Name": "EEG Anesthesia Dataset (Yousefi et al., 2025)",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
-  "DatasetType": "raw",
+  "Version": "1.0.1",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Ali Yousefi"
@@ -22,6 +22,10 @@
     "ten healthy, consenting volunteers aged 18–36 years participated in a study approved by the MGH Human Research Committee."
   ],
   "GeneratedBy": [
+    {
+      "Name": "Purdon et al. (2013) / DANDI:001285 preprocessing",
+      "Description": "64-channel BrainVision MRI Plus EEG acquired at 5,000 Hz (0.016-1000 Hz bandwidth), anti-alias filtered and downsampled upstream to 250 Hz before deposition on DANDI:001285."
+    },
     {
       "Name": "mne_bids",
       "Version": "0.20.0",

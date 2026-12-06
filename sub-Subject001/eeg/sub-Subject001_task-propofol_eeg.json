@@ -3,7 +3,12 @@
     "Manufacturer": "Brain Products",
     "PowerLineFrequency": 60.0,
     "SamplingFrequency": 250.0,
-    "SoftwareFilters": "n/a",
+    "SoftwareFilters": {
+        "Anti-aliasing and downsampling": {
+            "OriginalSamplingFrequency": 5000.0,
+            "DownsampledSamplingFrequency": 250.0
+        }
+    },
     "RecordingDuration": 9267.796,
     "RecordingType": "continuous",
     "EEGReference": "n/a",
@@ -14,5 +19,13 @@
     "ECGChannelCount": 0,
     "EMGChannelCount": 0,
     "MiscChannelCount": 0,
-    "TriggerChannelCount": 0
+    "TriggerChannelCount": 0,
+    "ManufacturersModelName": "BrainVision MRI Plus",
+    "HardwareFilters": {
+        "Analog bandpass": {
+            "LowCutoff": 0.016,
+            "HighCutoff": 1000.0
+        }
+    },
+    "TaskDescription": "Propofol-induced loss and recovery of consciousness protocol (Purdon et al., 2013): 20-min baseline, stepwise increasing then decreasing propofol effect-site concentrations (14-min plateaus) with a yes-no behavioral task every 4 s, followed by a 20-min post-infusion baseline (eyes closed). DANDI:001285 does not specify which exact subset of the session this 2.57 h (9,267.8 s) example_timeseries spans."
 }
